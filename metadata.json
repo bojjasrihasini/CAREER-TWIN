@@ -1,0 +1,7 @@
+{
+  "name": "CareerTwin AI - Multi-Sector Career Readiness Platform",
+  "description": "Multi-sector AI career guidance, skill gap analysis, personalized roadmap tracking, and measurable job readiness matching across 19 industries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
